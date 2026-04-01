@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local evidence store (test data)
+.witnesschain-store.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
